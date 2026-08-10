@@ -1,0 +1,9 @@
+include CHANGELOG.md
+include CODE_OF_CONDUCT.md
+include CONTRIBUTING.md
+include LICENSE
+include README.md
+include SAFETY.md
+include SECURITY.md
+recursive-include examples *.py
+recursive-include tests *.py
